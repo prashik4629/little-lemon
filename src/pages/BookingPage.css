@@ -1,0 +1,111 @@
+.booking-page__hero {
+  background-color: var(--primary-green);
+  padding: 3rem 0;
+}
+
+.booking-page__title {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--primary-yellow);
+  margin-bottom: 0.5rem;
+}
+
+.booking-page__subtitle {
+  color: var(--highlight-light);
+  font-size: 1rem;
+  max-width: 500px;
+}
+
+.booking-page__content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 3rem;
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+  align-items: start;
+}
+
+.booking-page__info {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: sticky;
+  top: 100px;
+}
+
+.info-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  background: var(--highlight-light);
+  padding: 1.1rem;
+  border-radius: 12px;
+}
+
+.info-card--note {
+  background: #fff8e1;
+  border: 1px solid var(--primary-yellow);
+}
+
+.info-card__icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.info-card h3 {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary-green);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.2rem;
+}
+
+.info-card p {
+  font-size: 0.88rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.info-card a {
+  color: var(--primary-green);
+  font-weight: 600;
+}
+
+.info-card a:hover {
+  text-decoration: underline;
+}
+
+.booking-page__form-wrapper {
+  background: var(--white);
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+
+@media (max-width: 900px) {
+  .booking-page__content {
+    grid-template-columns: 1fr;
+  }
+  .booking-page__info {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .booking-page__info {
+    grid-template-columns: 1fr;
+  }
+  .booking-page__form-wrapper {
+    padding: 1.5rem;
+  }
+  .booking-page__title {
+    font-size: 2.2rem;
+  }
+}

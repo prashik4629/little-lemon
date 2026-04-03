@@ -1,0 +1,100 @@
+.footer {
+  background-color: var(--primary-green);
+  color: var(--highlight-light);
+  margin-top: auto;
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 2.5rem;
+  padding: 3rem 1.5rem 2rem;
+}
+
+.footer__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer__lemon {
+  font-size: 2rem;
+}
+
+.footer__name {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-yellow);
+}
+
+.footer__desc {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  opacity: 0.85;
+  max-width: 200px;
+}
+
+.footer__nav h3,
+.footer__contact h3,
+.footer__social h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-yellow);
+  margin-bottom: 1rem;
+}
+
+.footer__nav ul,
+.footer__social ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer__nav a,
+.footer__social a {
+  font-size: 0.9rem;
+  color: var(--highlight-light);
+  opacity: 0.85;
+  transition: opacity 0.2s, color 0.2s;
+}
+
+.footer__nav a:hover,
+.footer__nav a:focus,
+.footer__social a:hover,
+.footer__social a:focus {
+  opacity: 1;
+  color: var(--primary-yellow);
+  outline: 2px solid var(--primary-yellow);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.footer__contact address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+.footer__contact a {
+  color: var(--highlight-light);
+  transition: color 0.2s;
+}
+
+.footer__contact a:hover,
+.footer__contact a:focus {
+  color: var(--primary-yellow);
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255,255,255,0.15);
+  padding: 1rem 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
